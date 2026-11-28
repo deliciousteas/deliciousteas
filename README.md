@@ -17,8 +17,12 @@ https://api.spencerwoo.com/substats/?source=bilibili&queryKey=396433632
 https://api.swo.moe/stats/bilibili/396433632
 -->
 
-* 🎓 **Master at** [Shenzhen University](https://www.szu.edu.cn/), 9/2022 - 6/2025. Complex Network,3DGIS.
-* 🎓 **Phd at** [Central South University](https://www.csu.edu.cn/), 9/2025 - now. network Visualization , Mixed-Initiative Visual Analytics 
-* ⚡ Python、JS
+## About Me
+Ph.D. Student @ CSU | Visualization & Visual Analytics | Agents for Graphs · Graphs for Agents
+## Education
+- **Ph.D. @ Central South University (2025 – Present)**  
+  Visualization & Visual Analytics | Agents for Graphs 
+- **M.Sc. @ Shenzhen University (2022 – 2025)**  
+  Urban Science | Complex Networks | Geospatial Network Modeling & Resilience Analysis
 * 🎞️ Social Media：[Bilibili](https://space.bilibili.com/396433632)
 * 📫 Email me at : deliciousenter@gmail.com
