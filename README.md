@@ -18,7 +18,7 @@ https://api.swo.moe/stats/bilibili/396433632
 -->
 
 ## About Me
-Ph.D. Student @ CSU | Visualization & Visual Analytics | Agents for Graphs · Graphs for Agents
+Ph.D. Student @ CSU | Visualization & Visual Analytics | Agents for Graphs
 ## Education
 - **Ph.D. @ Central South University (2025 – Present)**  
   Visualization & Visual Analytics | Agents for Graphs 
