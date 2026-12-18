@@ -18,10 +18,10 @@ https://api.swo.moe/stats/bilibili/396433632
 -->
 
 ## About Me
-Ph.D. Student @ CSU | Visualization & Visual Analytics | Agents for Graphs
+Ph.D. Student @ CSU 
 ## Education
 - **Ph.D. @ Central South University (2025 – Present)**  
-  Visualization & Visual Analytics | Agents for Graphs 
+  Visualization & Visual Analytics | Agents for Graphs & Graph for Agents | Llms-Driven Semantic Query Processing and Optimization
 - **M.Sc. @ Shenzhen University (2022 – 2025)**  
   Urban Science | Complex Networks | Geospatial Network Modeling & Resilience Analysis
 * 🎞️ Social Media：[Bilibili](https://space.bilibili.com/396433632)
